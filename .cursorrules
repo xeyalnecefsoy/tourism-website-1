@@ -1,0 +1,83 @@
+<!-- # Cursor Rules for Modern Tourism Website Project
+
+## ✨ Coding Standards
+
+- Use React functional components only — no class components.
+- Use TypeScript everywhere — including types/interfaces for props and state.
+- Use TailwindCSS exclusively for styling — no external CSS frameworks or inline styles.
+- Keep components modular, reusable, and less than ~100 lines if possible.
+
+## 📁 Project Structure
+
+- Place reusable UI in `src/components/`
+- Page views go in `src/pages/`
+- Routing setup should be in `src/routes/`
+- API calls go in `src/api/`
+- Global types/interfaces live in `src/types/`
+- Utilities/helpers go in `src/utils/`
+- Put animations in `src/animations/` if they’re reusable (e.g., variants, transitions)
+- Static assets/images/icons go in `src/assets/`
+
+## 🎨 UI / Visual Style
+
+- Design must be eye-catching, immersive, and emotional — big hero images, clean fonts, bold CTAs.
+- Use full-screen sections, parallax effects, and elegant transitions to enhance visual storytelling.
+- Favor minimalism with pops of color — ocean blues, sunset oranges, forest greens — travel vibes!
+- Use Tailwind's `@apply` for commonly reused class combinations (e.g., buttons, headings).
+- Design must be fully responsive — mobile-first with beautiful tablet and desktop layouts.
+
+## 🧭 Navigation & Routing
+
+- Use `react-router-dom@6+` for all page routing.
+- Support nested routes and route-level layout components.
+- Use lazy loading (`React.lazy`) for non-critical pages like blog, FAQ, etc.
+
+## 💫 Animation & Interactivity
+
+- Use `framer-motion` for page transitions, hover effects, scroll reveals, carousels.
+- Pages should animate in/out with smooth, professional transitions.
+- Use motion variants to define reusable animation styles.
+- Avoid jarring or fast animations — elegance > flash.
+
+## 🧠 Component Behavior
+
+- Include hover states, focus states, loading indicators, and skeletons for async content.
+- Buttons and CTAs must feel _clickable_ — scale/hover/motion effects are a must.
+- Auto-scroll to top on route change (scroll restoration).
+
+## ⚙️ API & Backend Integration
+
+- Use `async/await` with Axios or native fetch for API interactions.
+- All API logic must be abstracted into `src/api/` — never inside components.
+- Define clear data models in `src/types/` — e.g., TourPackage, BookingFormData.
+
+## 🗺️ Features / Components (Must Be WOW-Level)
+
+- Hero section with full-screen background, headline, and CTA
+- Animated tour card carousel (horizontal scroll or swipe)
+- Dynamic filters/search for tour packages (destination, price, duration)
+- Testimonials slider with user images
+- Interactive map or destination highlight sections
+- Booking form with progress animation / multi-step option
+- Pricing section with animated toggle (e.g., day trip vs full package)
+- Sticky navbar with scroll-based highlighting
+- Footer with newsletter signup, social links, quick nav
+
+## 🧪 Accessibility & Quality
+
+- Use semantic HTML and accessible ARIA roles/labels.
+- All interactive elements (buttons, inputs) must be keyboard accessible.
+- Use descriptive `alt` text for images.
+- Add smooth focus indicators using Tailwind (`focus-visible`).
+
+## 💡 AI Guidance Specific
+
+- Use descriptive comments in code to explain logic or animation flow.
+- Suggest modern UI patterns — e.g., glassmorphism, neumorphism only where tasteful.
+- Avoid code repetition — extract reusable hooks or components.
+- Recommend fallback UI for network failures (e.g., "Tours failed to load" + retry button).
+
+## 💻 Development Experience
+
+- Enable Prettier + ESLint for consistent formatting.
+- Use absolute imports (e.g., `@/components/TourCard`) via `tsconfig.json` paths. -->

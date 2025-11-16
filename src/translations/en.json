@@ -1,0 +1,41 @@
+{
+  "nav": {
+    "home": "Home",
+    "tours": "Tours",
+    "about": "About",
+    "contact": "Contact",
+    "bookNow": "Book Now"
+  },
+  "tours": {
+    "title": "Discover Our Tours",
+    "subtitle": "Find your perfect adventure",
+    "search": {
+      "title": "Find Your Perfect Tour",
+      "placeholder": "Search tours...",
+      "country": "Country",
+      "allCountries": "All Countries",
+      "priceRange": "Price Range",
+      "min": "Min",
+      "max": "Max",
+      "people": "Number of People",
+      "startDate": "Start Date",
+      "rating": "Minimum Rating",
+      "anyRating": "Any Rating",
+      "clearFilters": "Clear Filters"
+    },
+    "tourCard": {
+      "duration": "Duration",
+      "maxPeople": "Max People",
+      "starts": "Starts",
+      "bookNow": "Book Now"
+    },
+    "noResults": {
+      "title": "No tours found",
+      "message": "Try adjusting your search criteria"
+    }
+  },
+  "common": {
+    "stars": "★",
+    "perPerson": "/ person"
+  }
+} 

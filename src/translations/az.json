@@ -1,0 +1,41 @@
+{
+  "nav": {
+    "home": "Ana Səhifə",
+    "tours": "Turlar",
+    "about": "Haqqımızda",
+    "contact": "Əlaqə",
+    "bookNow": "İndi Rezervasiya Et"
+  },
+  "tours": {
+    "title": "Turlarımızı Kəşf Edin",
+    "subtitle": "Mükəmməl macəranızı tapın",
+    "search": {
+      "title": "Mükəmməl Turunuzu Tapın",
+      "placeholder": "Turları axtarın...",
+      "country": "Ölkə",
+      "allCountries": "Bütün Ölkələr",
+      "priceRange": "Qiymət Aralığı",
+      "min": "Min",
+      "max": "Max",
+      "people": "İnsan Sayı",
+      "startDate": "Başlanğıc Tarixi",
+      "rating": "Minimum Reytinq",
+      "anyRating": "İstənilən Reytinq",
+      "clearFilters": "Filtrləri Təmizlə"
+    },
+    "tourCard": {
+      "duration": "Müddət",
+      "maxPeople": "Maksimum İnsan",
+      "starts": "Başlayır",
+      "bookNow": "İndi Rezervasiya Et"
+    },
+    "noResults": {
+      "title": "Tur tapılmadı",
+      "message": "Axtarış meyarlarınızı dəyişdirin"
+    }
+  },
+  "common": {
+    "stars": "★",
+    "perPerson": "/ nəfər"
+  }
+} 
